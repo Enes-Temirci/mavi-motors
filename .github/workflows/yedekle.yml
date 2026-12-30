@@ -1,0 +1,35 @@
+# Haftada iki kez: listeyi yedekler, veritabanını uyanık tutar, ücretsiz alanı kontrol eder.
+name: Yedekle ve alanı kontrol et
+on:
+  schedule:
+    - cron: "23 4 * * 1,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  yedekle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listeyi yedekle
+        run: |
+          node - <<'JS'
+          const fs = require("fs"); global.window = {}; require(process.cwd() + "/js/ayar.js");
+          const A = window.AYAR, al = y => fetch(A.supabaseUrl + "/rest/v1/" + y, { headers: { apikey: A.supabaseAnahtar } }).then(c => { if (!c.ok) throw new Error("Veritabanı: " + c.status); return c.json(); });
+          (async () => {
+            const h = fs.readFileSync("index.html", "utf8");
+            fs.writeFileSync("index.html", h.replace(/(og:image" content=")[^"]*/, "$1https://mavimotors.pages.dev/img/paylasim.jpg"));
+            const l = await al("urunler?select=sira,ad,marka,teker,yakit,durum,hiz,menzil,aciklama,ozellikler,fotograflar,satildi,yakinda&yayinda=eq.true&order=sira");
+            if (l.length) fs.writeFileSync("js/yedek.js", "// Son yedek: " + new Date().toISOString() + "\nwindow.YEDEK_URUNLER = " + JSON.stringify(l, null, 1) + ";\n");
+            const k = await al("rpc/kota");
+            fs.writeFileSync("/tmp/kota", String(Math.ceil(Math.max(k.fotograf, k.veritabani))));
+          })();
+          JS
+          git config user.name yedek
+          git config user.email yedek@users.noreply.github.com
+          git add js/yedek.js index.html
+          git diff --cached --quiet || { git commit -m "Ürün yedeği" && git push; }
+      - name: Supabase alanı yarıyı geçti mi
+        run: |
+          K=$(cat /tmp/kota); echo "Kullanım: %$K"
+          if [ "$K" -ge 50 ]; then echo "::error::Supabase ücretsiz alanının yarısı geçildi. Panelden eski araçları sil."; exit 1; fi
