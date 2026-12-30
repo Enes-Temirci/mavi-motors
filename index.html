@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mavi Motors Merzifon | Elektrikli scooter, motosiklet, triportör</title>
+<meta name="claude:search" content="Merzifon'daki motor bayisi Mavi Motors'un vitrin sitesi. Ziyaretçi teker sayısına göre araç seçer, renklerine ve özelliklerine bakar, fiyatı WhatsApp'tan sorar. Mavi yol tabelası görünümünde.">
+<meta name="description" content="Merzifon'da elektrikli scooter, motosiklet, triportör ve elektrikli kamyonet. Yetkili satıcı ve servis: tamir, lityum pil, menzil uzatma, hibrit motor. Bilgi için 0553 305 70 79.">
+<meta name="theme-color" content="#0b4ea2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Mavi Motors Merzifon">
+<meta property="og:description" content="Elektrikli scooter, motosiklet, triportör. Yetkili satıcı ve servis.">
+<meta property="og:image" content="img/paylasim.jpg">
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="font/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MotorcycleDealer","name":"Mavi Motors","telephone":"+905533057079","email":"mavimotor05@gmail.com",
+"address":{"@type":"PostalAddress","streetAddress":"Bağlarbaşı Mah. Zübeyde Hanım Cd. No:29","addressLocality":"Merzifon","addressRegion":"Amasya","postalCode":"05300","addressCountry":"TR"},
+"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Hibrit motor"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Menzil uzatma"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lityum pil"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tamir ve servis"}}],
+"sameAs":["https://www.instagram.com/mavimotors05/"]}
+</script>
+</head>
+<body>
+<a class="atla" href="#araclar">Araçlara geç</a>
+
+<header class="ust">
+  <a class="plaka" href="#bas" aria-label="Mavi Motors, sayfa başı"><i>TR</i><b>05 Mavi Motors</b></a>
+  <nav aria-label="Sayfa bölümleri">
+    <a href="#araclar">Araçlar</a>
+    <a href="#menzil">Menzil</a>
+    <a href="#servis">Servis</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <a class="ust-tel" href="tel:+905533057079">0553 305 70 79</a>
+</header>
+
+<main id="bas">
+  <section class="tabela" aria-label="Araç seçici">
+    <div class="tabela-ic">
+      <div class="yonler">
+        <h1>Kaç teker lazım?</h1>
+        <div class="yon-liste" role="group" aria-label="Teker sayısı" id="yonler"></div>
+        <p class="tabela-not">Merzifon'da yetkili satış ve servis</p>
+      </div>
+      <div class="sahne">
+        <div class="kunye" id="kunye" aria-live="polite"></div>
+        <div class="arac" id="arac"></div>
+      </div>
+    </div>
+    <div class="yol" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="bolum" id="araclar">
+    <div class="bolum-bas">
+      <h2>Dükkandaki araçlar</h2>
+      <p>Fiyatlar sitede yazmaz. Beğendiğini WhatsApp'tan sor, güncel fiyatı ve taksit seçeneklerini söyleyelim.</p>
+    </div>
+    <div class="suzgec" id="suzgec" role="group" aria-label="Araçları süz"></div>
+    <div class="izgara" id="izgara"></div>
+  </section>
+
+  <section class="menzil" id="menzil">
+    <div class="menzil-ic">
+      <div class="menzil-soru">
+        <h2>Günde kaç km yapıyorsun?</h2>
+        <output id="km-yazi" for="km">30 km</output>
+        <input type="range" id="km" min="5" max="120" step="5" value="30" aria-label="Günlük yol, kilometre">
+        <p id="menzil-ozet"></p>
+      </div>
+      <div class="seritler" id="seritler"></div>
+      <p class="kucuk">Tam şarjla gidilen en düşük mesafe alındı. Yük, yokuş ve soğuk havada menzil kısalır.</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="servis">
+    <div class="bolum-bas">
+      <h2>Servis ve yenileme</h2>
+      <p>Aracının markasını ve ne istediğini yaz, ne yapılabileceğini söyleyelim.</p>
+    </div>
+    <div class="hizmetler">
+      <a class="hizmet" data-hizmet="Hibrit motor" href="https://wa.me/905533057079" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill-rule="evenodd" d="M8 10a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v42h3v6H5v-6h3zm6 2v13h12V12z"/><path d="M50 8 36 34h9l-4 22 17-29h-9l5-19z"/></svg><b>Hibrit motor</b><span>Elektrikli aracına hibrit motor desteği.</span><u>WhatsApp'tan sor</u></a>
+      <a class="hizmet" data-hizmet="Menzil uzatma" href="https://wa.me/905533057079" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 14h8v36H6zM50 14h8v36h-8z"/><path d="M17 32h22" fill="none" stroke="currentColor" stroke-width="7" stroke-dasharray="8 5"/><path d="M34 20l13 12-13 12z"/></svg><b>Menzil uzatma</b><span>Tek şarjla daha uzağa gitmek isteyenlere.</span><u>WhatsApp'tan sor</u></a>
+      <a class="hizmet" data-hizmet="Lityum pil" href="https://wa.me/905533057079" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill-rule="evenodd" d="M12 14h40a5 5 0 0 1 5 5v30a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V19a5 5 0 0 1 5-5zm1 6v28h38V20z"/><path d="M14 8h10v6H14zM40 8h10v6H40zM19 26h5v12h8v5H19zM35 31h5v12h-5zM35 25h5v4h-5zM43 31.500h3v-3h3v3h2v3h-2v3h-3v-3h-3z"/></svg><b>Lityum pil</b><span>Aküden lityum pile geçiş ve pil değişimi.</span><u>WhatsApp'tan sor</u></a>
+      <a class="hizmet" data-hizmet="Tamir ve servis" href="https://wa.me/905533057079" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 9a13 13 0 0 0-16 17L9 45a5.6 5.6 0 0 0 8 8l19-19A13 13 0 0 0 53 18l-8 8-7-2-2-7z"/></svg><b>Tamir ve servis</b><span>Bakım, arıza ve yedek parça.</span><u>WhatsApp'tan sor</u></a>
+    </div>
+  </section>
+
+  <section class="bolum" id="iletisim">
+    <div class="iletisim">
+      <div class="iletisim-sol">
+        <h2>Fiyat sor, servis al</h2>
+        <p>Yaz, ara ya da dükkana gel. Satış da servis de aynı numarada.</p>
+        <a class="numara" href="tel:+905533057079">0553 305 70 79</a>
+        <a class="adres" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ba%C4%9Flarba%C5%9F%C4%B1%2C%20Z%C3%BCbeyde%20Han%C4%B1m%20Cd.%20No%3A29%2C%2005300%20Merzifon%2FAmasya" target="_blank" rel="noopener">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V20a8 8 0 0 1 8-8h6M30 4l9 8-9 8"/></svg>
+          <span><b>Yol tarifi al</b>Bağlarbaşı Mah. Zübeyde Hanım Cd. No:29, Merzifon</span>
+        </a>
+        <a class="adres insta" href="https://www.instagram.com/mavimotors05/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 14h10l4-6h10l4 6h10v26H5z"/><circle cx="24" cy="26" r="7.500"/></svg>
+          <span><b>@mavimotors05</b>Yeni gelen araçlar Instagram'da</span>
+          <i>Takip et</i>
+        </a>
+        <p class="eposta">E-posta: <a href="mailto:mavimotor05@gmail.com">mavimotor05@gmail.com</a></p>
+      </div>
+      <form class="mesaj" id="mesaj">
+        <label for="m-ad">Adın</label>
+        <input id="m-ad" name="ad" autocomplete="name" required maxlength="60">
+        <label for="m-arac">Ne için yazıyorsun?</label>
+        <select id="m-arac" name="arac"></select>
+        <label for="m-not">Mesajın</label>
+        <textarea id="m-not" name="not" rows="4" maxlength="500" placeholder="Örneğin: Taksitle almak istiyorum"></textarea>
+        <button class="dugme" type="submit">WhatsApp'ta aç</button>
+        <p class="kucuk">Mesajın hazır halde açılır, göndermek sana kalır. Site hiçbir bilgini kaydetmez.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="alt">
+  <span class="plaka"><i>TR</i><b>05 Mavi Motors</b></span>
+  <p>Elektrikli scooter, motosiklet, triportör. Yetkili satıcı, yetkili servis. Amasya, Merzifon.</p>
+  <a class="alt-insta" href="https://www.instagram.com/mavimotors05/" target="_blank" rel="noopener">Instagram: @mavimotors05</a>
+</footer>
+
+<div class="cep-bar">
+  <a href="tel:+905533057079">Ara</a>
+  <a class="wa" id="cep-wa" href="https://wa.me/905533057079" target="_blank" rel="noopener">WhatsApp'tan sor</a>
+</div>
+
+<dialog id="detay" aria-labelledby="d-ad"></dialog>
+
+<script src="js/ayar.js"></script>
+<script src="js/yedek.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
