@@ -1,6 +1,29 @@
-// Veritabanına ulaşılamazsa gösterilen son ürün listesi. Haftalık görev bunu kendisi yeniler.
+// Son yedek: 2026-12-31T12:31:11.310Z
 window.YEDEK_URUNLER = [
  {
+  "sira": 0,
+  "ad": "S1",
+  "marka": "arora",
+  "teker": 4,
+  "yakit": "elektrik",
+  "durum": "0km",
+  "hiz": 45,
+  "menzil": "70-90",
+  "aciklama": "",
+  "ozellikler": [],
+  "fotograflar": [
+   {
+    "ad": "",
+    "url": "https://asyylxufrrxwzymokwqj.supabase.co/storage/v1/object/public/urunler/e87f1d62-a1b8-4f44-82c9-30b4a1e264f4.webp",
+    "renk": "",
+    "kesim": true
+   }
+  ],
+  "satildi": false,
+  "yakinda": false
+ },
+ {
+  "sira": 10,
   "ad": "PickGo",
   "marka": "FCM",
   "teker": 4,
@@ -45,17 +68,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/pickgo.webp",
     "ad": "Beyaz",
+    "url": "img/pickgo.webp",
     "renk": "#f4f7fb",
     "kesim": true
    }
   ],
-  "sira": 10,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 20,
   "ad": "Princessa 50",
   "marka": "FCM",
   "teker": 2,
@@ -100,35 +123,35 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/princessa-mavi.webp",
     "ad": "Açık mavi",
+    "url": "img/princessa-mavi.webp",
     "renk": "#8cc4e4",
     "kesim": true
    },
    {
-    "url": "img/princessa-pembe.webp",
     "ad": "Pembe",
+    "url": "img/princessa-pembe.webp",
     "renk": "#c39bc4",
     "kesim": true
    },
    {
-    "url": "img/princessa-beyaz.webp",
     "ad": "Beyaz",
+    "url": "img/princessa-beyaz.webp",
     "renk": "#f4f4f4",
     "kesim": true
    },
    {
-    "url": "img/princessa-gri.webp",
     "ad": "Gri",
+    "url": "img/princessa-gri.webp",
     "renk": "#a8aaaa",
     "kesim": true
    }
   ],
-  "sira": 20,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 30,
   "ad": "Zeplin",
   "marka": "FCM",
   "teker": 3,
@@ -173,23 +196,23 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/zeplin-mavi.webp",
     "ad": "Açık mavi",
+    "url": "img/zeplin-mavi.webp",
     "renk": "#9cccea",
     "kesim": true
    },
    {
-    "url": "img/zeplin-krem.webp",
     "ad": "Krem",
+    "url": "img/zeplin-krem.webp",
     "renk": "#f1eedd",
     "kesim": true
    }
   ],
-  "sira": 30,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 40,
   "ad": "Optimus XR",
   "marka": "FCM",
   "teker": 4,
@@ -234,17 +257,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/optimus-xr.webp",
     "ad": "Beyaz",
+    "url": "img/optimus-xr.webp",
     "renk": "#f4f7fb",
     "kesim": true
    }
   ],
-  "sira": 40,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 50,
   "ad": "Jett",
   "marka": "FCM",
   "teker": 2,
@@ -281,35 +304,35 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/jett-kirmizi.webp",
     "ad": "Kırmızı",
+    "url": "img/jett-kirmizi.webp",
     "renk": "#c10000",
     "kesim": true
    },
    {
-    "url": "img/jett-pembe.webp",
     "ad": "Pembe",
+    "url": "img/jett-pembe.webp",
     "renk": "#d9718f",
     "kesim": true
    },
    {
-    "url": "img/jett-beyaz.webp",
     "ad": "Beyaz",
+    "url": "img/jett-beyaz.webp",
     "renk": "#f4f4f4",
     "kesim": true
    },
    {
-    "url": "img/jett-siyah.webp",
     "ad": "Siyah",
+    "url": "img/jett-siyah.webp",
     "renk": "#17191b",
     "kesim": true
    }
   ],
-  "sira": 50,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 51,
   "ad": "Navara New",
   "marka": "Arora",
   "teker": 3,
@@ -346,23 +369,23 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/navara-bej.webp",
     "ad": "Bej",
+    "url": "img/navara-bej.webp",
     "renk": "#b8a17a",
     "kesim": true
    },
    {
-    "url": "img/navara-gri.webp",
     "ad": "Gri",
+    "url": "img/navara-gri.webp",
     "renk": "#5d6b7a",
     "kesim": true
    }
   ],
-  "sira": 60,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 53,
   "ad": "Crafter 88",
   "marka": "Zelsun",
   "teker": 3,
@@ -387,17 +410,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/crafter-88.webp",
     "ad": "",
+    "url": "img/crafter-88.webp",
     "renk": "",
     "kesim": true
    }
   ],
-  "sira": 70,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 54,
   "ad": "Crafter 45",
   "marka": "Zelsun",
   "teker": 3,
@@ -422,17 +445,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/crafter-45.webp",
     "ad": "",
+    "url": "img/crafter-45.webp",
     "renk": "",
     "kesim": true
    }
   ],
-  "sira": 80,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 56,
   "ad": "Panzer",
   "marka": "HRC-A",
   "teker": 4,
@@ -443,11 +466,11 @@ window.YEDEK_URUNLER = [
   "aciklama": "Kasalı, dört tekerlekli elektrikli iş aracı.",
   "ozellikler": [],
   "fotograflar": [],
-  "yakinda": true,
-  "sira": 90,
-  "satildi": false
+  "satildi": false,
+  "yakinda": true
  },
  {
+  "sira": 60,
   "ad": "MRS 47500",
   "marka": "Zelsun",
   "teker": 3,
@@ -476,17 +499,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/kabinli-bordo.webp",
     "ad": "",
+    "url": "img/kabinli-bordo.webp",
     "renk": "",
     "kesim": false
    }
   ],
-  "sira": 100,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 70,
   "ad": "VNS 52500",
   "marka": "Zelsun",
   "teker": 3,
@@ -515,17 +538,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/kabinli-gri.webp",
     "ad": "",
+    "url": "img/kabinli-gri.webp",
     "renk": "",
     "kesim": false
    }
   ],
-  "sira": 110,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 80,
   "ad": "VM4+",
   "marka": "Volta",
   "teker": 3,
@@ -542,17 +565,17 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/volta-vm4.webp",
     "ad": "",
+    "url": "img/volta-vm4.webp",
     "renk": "",
     "kesim": false
    }
   ],
-  "sira": 120,
   "satildi": false,
   "yakinda": false
  },
  {
+  "sira": 100,
   "ad": "Özel yapım 0001",
   "marka": "",
   "teker": 2,
@@ -577,13 +600,12 @@ window.YEDEK_URUNLER = [
   ],
   "fotograflar": [
    {
-    "url": "img/ozel-yapim.webp",
     "ad": "",
+    "url": "img/ozel-yapim.webp",
     "renk": "",
     "kesim": true
    }
   ],
-  "sira": 130,
   "satildi": false,
   "yakinda": false
  }
